@@ -55,10 +55,10 @@ test.describe('Happy Path', () => {
     await checkoutButton.click();
 
     const inputFirstName = page.getByRole('textbox', { name: 'First Name' });
-    await inputFirstName.fill('D');
+    await inputFirstName.fill('Test Name');
 
     const inputLastName = page.getByRole('textbox', { name: 'Last Name' });
-    await inputLastName.fill('M');
+    await inputLastName.fill('Test Last Name');
 
     const inputZipCode = page.getByRole('textbox', { name: 'Zip/Postal Code' });
     await inputZipCode.fill('123');
